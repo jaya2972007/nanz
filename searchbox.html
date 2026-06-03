@@ -1,0 +1,68 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Page</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            background:#f4f4f4;
+        }
+
+        .search-box{
+            display:flex;
+            gap:10px;
+        }
+
+        input[type="text"]{
+            width:300px;
+            padding:12px;
+            border:1px solid #ccc;
+            border-radius:5px;
+            font-size:16px;
+        }
+
+        button{
+            padding:12px 20px;
+            border:none;
+            background:#007bff;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<form action="https://formsubmit.co/"jayananthini29@gmail.com" method="POST" class="search-box">
+
+    <!-- Search input -->
+    <input
+        type="text"
+        name="search_query"
+        placeholder="Search anything..."
+        required
+    >
+
+    <button type="submit">Search</button>
+
+    <!-- Optional settings -->
+    <input type="hidden" name="_subject" value="New Search Query">
+    <input type="hidden" name="_captcha" value="false">
+
+</form>
+
+</body>
+</html>
+```
